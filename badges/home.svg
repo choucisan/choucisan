@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="34" viewBox="0 0 90 34" role="img" aria-label="Home">
+  <title>Home</title>
+  <defs>
+    <linearGradient id="bg-home" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#396E64"/>
+      <stop offset="100%" stop-color="#2B554D"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="89" height="33" rx="16.5" fill="url(#bg-home)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <svg x="13" y="8.5" width="17" height="17" viewBox="0 0 24 24" fill="none">
+    <circle cx="12" cy="12" r="9.2" stroke="#FFFFFF" stroke-width="1.9"/>
+    <path d="M2.8 12h18.4M12 2.8a13.8 13.8 0 0 1 0 18.4M12 2.8a13.8 13.8 0 0 0 0 18.4" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round"/>
+  </svg>
+  <text x="37" y="21.6" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="-0.01em">Home</text>
+</svg>

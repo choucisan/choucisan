@@ -3,13 +3,13 @@
 Hi there! 👋 I'm [Zhishan Zou](https://choucisan.github.io/about), an undergraduate student at Beijing University of Posts and Telecommunications. I work on representation learning, video understanding, and AI agents, with a particular interest in building AI systems that can perceive, reason, and act in dynamic environments. My publications are available on [Google Scholar](https://scholar.google.com/citations?user=MLkojp4AAAAJ&hl=en). I'm always happy to connect, exchange ideas, and explore potential collaborations.
 
 <p align="center">
-  <a href="mailto:choucisan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://choucisan.github.io"><img src="https://img.shields.io/badge/Home-315f56?style=flat&logo=googlechrome&logoColor=white" alt="Personal website"></a>
-  <a href="https://scholar.google.com/citations?user=MLkojp4AAAAJ&hl=en"><img src="https://img.shields.io/badge/Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
-  <a href="https://github.com/choucisan"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://huggingface.co/choucsan"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
-  <a href="https://www.modelscope.cn/profile/choucisan"><img src="https://img.shields.io/badge/ModelScope-624AFF?style=flat&logo=modelscope&logoColor=white" alt="ModelScope"></a>
-  <a href="https://www.xiaohongshu.com/user/profile/624aab39000000001000d3bc"><img src="https://img.shields.io/badge/Rednote-FF2442?style=flat&logo=xiaohongshu&logoColor=white" alt="Xiaohongshu"></a>
+  <a href="mailto:choucisan@gmail.com"><img src="badges/email.svg" height="34" alt="Email"></a>&nbsp;
+  <a href="https://choucisan.github.io"><img src="badges/home.svg" height="34" alt="Personal website"></a>&nbsp;
+  <a href="https://scholar.google.com/citations?user=MLkojp4AAAAJ&hl=en"><img src="badges/scholar.svg" height="34" alt="Google Scholar"></a>&nbsp;
+  <a href="https://github.com/choucisan"><img src="badges/github.svg" height="34" alt="GitHub"></a>&nbsp;
+  <a href="https://huggingface.co/choucsan"><img src="badges/huggingface.svg" height="34" alt="Hugging Face"></a>&nbsp;
+  <a href="https://www.modelscope.cn/profile/choucisan"><img src="badges/modelscope.svg" height="34" alt="ModelScope"></a>&nbsp;
+  <a href="https://www.xiaohongshu.com/user/profile/624aab39000000001000d3bc"><img src="badges/rednote.svg" height="34" alt="Xiaohongshu"></a>
 </p>
 
 ## Start Here

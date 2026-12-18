@@ -1,4 +1,4 @@
-![logo](onethree_logo.jpeg)
+![OneThree — Winter Solstice Edition](figures/onethree_logo_winter_solstice.jpeg)
 
 Hi there! 👋 I'm [Zhishan Zou](https://choucisan.github.io/about), an undergraduate student at Beijing University of Posts and Telecommunications. I work on representation learning, video understanding, and AI agents, with a particular interest in building AI systems that can perceive, reason, and act in dynamic environments. My publications are available on [Google Scholar](https://scholar.google.com/citations?user=MLkojp4AAAAJ&hl=en). I'm always happy to connect, exchange ideas, and explore potential collaborations.
 

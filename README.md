@@ -9,7 +9,7 @@ Hi there! 👋 I'm [Zhishan Zou](https://choucisan.github.io/about), an undergra
   <a href="https://github.com/choucisan"><img src="badges/github.svg" height="34" alt="GitHub"></a>&nbsp;
   <a href="https://huggingface.co/choucsan"><img src="badges/huggingface.svg" height="34" alt="Hugging Face"></a>&nbsp;
   <a href="https://www.modelscope.cn/profile/choucisan"><img src="badges/modelscope.svg" height="34" alt="ModelScope"></a>&nbsp;
-  <a href="https://www.xiaohongshu.com/user/profile/624aab39000000001000d3bc"><img src="badges/rednote.svg" height="34" alt="Xiaohongshu"></a>
+  <a href="https://www.xiaohongshu.com/user/profile/624aab39000000001000d3bc"><img src="badges/xiaohongshu.svg" height="34" alt="Xiaohongshu"></a>
 </p>
 
 ## Start Here

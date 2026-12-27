@@ -56,6 +56,7 @@ Hi there! 👋 I'm [Zhishan Zou](https://choucisan.github.io/about), an undergra
 
 - 📄 **[WebGym: Scaling Training Environments for Visual Web Agents with Realistic Tasks](https://choucisan.github.io/slides/WebGym.pdf)** [Paper Reading] A walkthrough of visual web agents and WebGym, covering accessibility trees, realistic browser tasks, online reinforcement learning from successful attempts, and generalization to new websites. [[paper](https://arxiv.org/abs/2601.02439v6)]
 - 📄 **[InternVideo3: Agentify Foundation Models with Multimodal Contextual Reasoning](https://choucisan.github.io/slides/InternVideo3.pdf)** [Paper Reading] A technical walkthrough of InternVideo3, covering visual‑agent reasoning, M²LA cache compression, staged long‑video training, benchmark results, and efficient agentic inference.
+- 📄 **[DAPO: An Open-Source LLM Reinforcement Learning System at Scale](https://choucisan.github.io/slides/DAPO.pdf)** [Paper Reading] A walkthrough from PPO and GRPO to DAPO for large-scale long-CoT LLM reinforcement learning, covering Clip-Higher, Dynamic Sampling, Token-Level Policy Gradient Loss, Overlong Reward Shaping, and SAPO. [[paper](https://arxiv.org/abs/2503.14476)]
 - 📄 **[Abductive Reasoning in Deep Learning](https://choucisan.github.io/slides/ABR4DL.pdf)** [Research Introduction] An introduction to abductive reasoning from philosophy and scientific discovery to its use in language, knowledge graphs, images, videos, and questions of AI cognition.
 
 ### Contributions
